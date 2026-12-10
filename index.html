@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+      (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114925958', 'ym');
+
+      ym(114925958, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#350e10">
+  <title>Экспресс GLOW UP</title>
+  <link rel="icon" href="data:,">
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Cormorant+Garamond:ital,wght@0,700;1,500;1,600&family=Manrope:wght@400;500;700;800&family=Montserrat:wght@400;700&display=swap");
+
+    :root {
+      color-scheme: dark;
+      --body: "Manrope", "Segoe UI", sans-serif;
+      --display: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #240809; color: #fff0dc; font: 500 1rem/1.4 var(--body); }
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; overflow: hidden;
+      -webkit-clip-path: inset(50%); clip-path: inset(50%); white-space: nowrap;
+    }
+
+    .frame {
+      --section-title-size: clamp(23px, 6.55cqw, 34px);
+      --main-copy-size: clamp(14px, 3.72cqw, 17px);
+      width: min(100%, 480px); margin-inline: auto; container-type: inline-size;
+    }
+
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden;
+      padding: clamp(13px, 3.4cqw, 18px) 0 28cqw;
+      background:
+        radial-gradient(circle at 12% 27%, #ffd19ccf 0, #f8a05283 3px, transparent 7px),
+        radial-gradient(circle at 8% 23%, #ffd19cc2 0, transparent 2.5px),
+        radial-gradient(circle at 11% 37%, #ffcc91be 0, #f49b4d83 2px, transparent 5px),
+        url("./glow-up-card-assets/rendered/hero-velvet-folds.webp") center top / 100% 114cqw no-repeat,
+        radial-gradient(ellipse at 34% 50%, #9a321b8c, transparent 58%),
+        radial-gradient(ellipse at 8% 35%, #63160f 0%, transparent 59%),
+        linear-gradient(105deg, #40050b, #4a080f 22%, #2a0507 60%, #41050c 100%);
+    }
+
+    .masthead { text-align: center; }
+    h1 { margin: 0; font-weight: 500; line-height: 1; }
+    .kicker {
+      display: block; color: #ffeccb; padding-block: 4px 8px;
+      font: 500 clamp(11px, 3.8cqw, 18px)/1.15 var(--body);
+      letter-spacing: .58em; text-indent: .58em; text-transform: uppercase;
+    }
+
+    .title-lockup {
+      display: inline-block; position: relative; vertical-align: top;
+      font: 500 clamp(49px, 17.4cqw, 83px)/.93 "Bodoni Moda", "Times New Roman", serif;
+      letter-spacing: -.042em; white-space: nowrap;
+    }
+
+    .title {
+      display: block; color: #ffce75;
+      background: linear-gradient(#fff4c4 13%, #ffdb82 40%, #e8a037 71%, #bd751c 89%, #fac665);
+      -webkit-background-clip: text;
+      background-clip: text; -webkit-text-fill-color: transparent;
+      -webkit-text-stroke: .35px #f9d38c;
+    }
+
+    .title-spark {
+      position: absolute; left: var(--x); top: var(--y); width: .19em; height: .19em;
+      transform: translate(-50%, -50%); pointer-events: none;
+      background:
+        radial-gradient(circle closest-side, #ffe2a8b8 7%, #eeb36a56 25%, transparent 64%),
+        radial-gradient(ellipse 4% 50% at center, #ffe6ad99, #e6a14e38 58%, transparent),
+        radial-gradient(ellipse 50% 4% at center, #ffe6ad99, #e6a14e38 58%, transparent);
+    }
+
+    .title-spark:nth-of-type(2) { --x: 4%; --y: 30%; }
+    .title-spark:nth-of-type(3) { --x: 29%; --y: 87%; }
+    .title-spark:nth-of-type(4) { --x: 43%; --y: 21%; }
+    .title-spark:nth-of-type(5) { --x: 83%; --y: 86%; }
+    .title-spark:nth-of-type(6) { --x: 98%; --y: 28%; }
+
+    .divider {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      margin: 3px auto 0; width: 49%; color: #ffda8b; font: 400 21px/1 "Segoe UI Symbol", sans-serif;
+    }
+
+    .divider::before, .divider::after, .wish::before {
+      content: ""; height: 1px;
+      background: linear-gradient(90deg, transparent, #d19b54 22%, #ffe2a1 50%, #be8143 78%, transparent);
+    }
+
+    .divider::before, .divider::after { flex: 1; }
+
+    .snowflake { display: block; flex: none; width: 18px; height: 21px; }
+
+    .portrait {
+      position: absolute; z-index: -2;
+      inset: calc(16px + clamp(53px, 14.8cqw, 71px)) 0 auto;
+      margin: 0; height: auto; aspect-ratio: 1121 / 1403;
+    }
+
+    .portrait img {
+      display: block; width: 100%; height: auto;
+    }
+
+    .copy {
+      width: min(calc(100% - 32px), 350px);
+      margin: clamp(244px, 78cqw, 372px) auto 0;
+      color: #fff1de; text-align: center;
+    }
+
+    .offer-summary {
+      --result-size: var(--main-copy-size);
+      display: grid; grid-template-columns: 25% minmax(0, 1fr);
+      gap: clamp(10px, 3.8cqw, 18px); width: min(100%, 75cqw);
+      margin-inline: auto; padding-block: 8px;
+      /* Keep the wish, button and still life at the same vertical positions. */
+      min-height: calc(clamp(32px, 8.9cqw, 43px) + 21px + 5.72 * var(--result-size));
+    }
+
+    .duration {
+      display: grid; align-content: center; justify-items: center; gap: 3px;
+      margin: 0; padding-inline-end: 8px; border-inline-end: 1px solid #e6b684;
+      color: #ffeccc; font: 400 clamp(14px, 4.2cqw, 20px)/1 Georgia, serif;
+    }
+
+    .duration-lead { font: italic 600 clamp(20px, 5.6cqw, 27px)/1 var(--display); }
+
+    .duration-number {
+      color: #f5cb86; font: italic 600 clamp(55px, 19.5cqw, 91px)/.79 var(--display);
+    }
+
+    .duration-number svg { display: block; width: .401em; height: .79em; overflow: visible; }
+
+    .results {
+      display: grid; align-content: center; gap: clamp(6px, 2cqw, 10px);
+      margin: 0; padding: 0; list-style: none;
+      font: 400 var(--result-size)/1.35 "Montserrat", var(--body); text-align: left;
+    }
+
+    .wish {
+      margin: 10px 0 15px; color: #ffe6be; text-wrap: balance;
+      font: italic 600 clamp(18px, 4.95cqw, 24px)/1.14 var(--display);
+    }
+
+    .wish::before { display: block; width: 73%; margin: 0 auto 6px; box-shadow: 0 0 8px #fdb05c88; }
+
+    .hero-start {
+      display: inline-flex; align-items: center; min-height: 48px;
+      color: #ffdfa5; font: 700 clamp(18px, 4.7cqw, 22px)/1.15 var(--body);
+    }
+
+    .cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: min(82%, 306px); min-height: 48px; padding: 10px 15px; border-radius: 100px;
+      border: 1px solid #fff4bd; color: #5a0d0e; text-decoration: none;
+      font: 800 clamp(15px, 4.3cqw, 19px)/1.15 var(--body); text-align: center;
+      background: linear-gradient(117deg, #ffc66e 5%, #fff0cf 48%, #ffdb9a 78%, #efa94b);
+      box-shadow: inset 0 0 4px #fff3d4, 0 4px 8px #28040570;
+    }
+
+    .hero .cta { display: flex; margin: 2px auto 0; }
+
+    .cta:focus-visible { outline: 2px solid #ffe6be; outline-offset: 4px; }
+
+    @media (max-width: 345px) {
+      .copy { width: calc(100% - 28px); }
+      .results { margin-inline-end: -8px; }
+      .wish { margin-bottom: 12px; }
+      .cta { width: 88%; }
+    }
+
+    @media (forced-colors: active) {
+      .title { -webkit-text-fill-color: currentColor; -webkit-text-stroke: 0; }
+    }
+  </style>
+  <link rel="stylesheet" href="./glow-up-program.css">
+  <link rel="stylesheet" href="./glow-up-transformations.css">
+  <link rel="stylesheet" href="./glow-up-offer.css">
+  <link rel="stylesheet" href="./glow-up-gifts.css">
+  <link rel="stylesheet" href="./glow-up-footer.css">
+  <link rel="stylesheet" href="./glow-up-sticky-purchase.css">
+  <script src="./glow-up-transformations.js" defer></script>
+  <script src="./glow-up-fortune.js" defer></script>
+  <script src="./glow-up-sticky-purchase.js" defer></script>
+</head>
+<body>
+  <noscript><div><img src="https://mc.yandex.ru/watch/114925958" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+    <defs>
+      <image id="blocks-reference" href="./glow-up-card-assets/program-decor.png" width="724" height="2172"/>
+      <clipPath id="style-card-contour">
+        <path d="M46 300 C56 286 47 274 50 252 C49 230 54 216 55 194 C57 162 56 135 61 113 C66 87 77 69 98 56 C114 46 142 44 164 44 C173 43 191 46 195 56 C197 61 198 65 197 72 C204 82 208 95 208 109 C207 117 209 128 214 136 C218 143 225 149 224 156 C221 160 216 161 213 165 C213 170 217 174 217 179 C218 183 211 187 209 190 C209 204 203 209 192 211 L169 212 C165 223 165 234 164 242 C180 247 195 246 208 251 C222 256 227 268 228 291 C233 301 250 310 258 317 C276 329 288 337 294 356 C295 364 298 370 299 378 C304 377 305 369 309 372 C313 375 307 391 304 399 C308 402 305 410 302 415 C307 419 306 426 302 431 C303 434 302 440 298 446 C299 451 300 456 294 462 C294 467 288 472 282 477 C278 510 271 536 259 565 C257 582 269 596 280 608 C287 622 296 636 303 650 L59 650 C63 634 74 612 80 599 C87 585 91 570 94 559 C71 563 47 572 29 570 C13 569 7 560 6 544 C5 522 12 495 20 471 C27 442 31 416 37 393 C43 372 42 356 44 338 C43 323 48 311 46 300 Z"/>
+      </clipPath>
+      <symbol id="snowflake-mark" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5v19 M8.7 4.7 12 7.3l3.3-2.6 M8.7 19.3l3.3-2.6 3.3 2.6"/>
+          <path d="M12 2.5v19 M8.7 4.7 12 7.3l3.3-2.6 M8.7 19.3l3.3-2.6 3.3 2.6" transform="rotate(60 12 12)"/>
+          <path d="M12 2.5v19 M8.7 4.7 12 7.3l3.3-2.6 M8.7 19.3l3.3-2.6 3.3 2.6" transform="rotate(120 12 12)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+  <main class="frame">
+    <div class="intro-scene">
+    <section class="hero" aria-labelledby="hero-title">
+      <header class="masthead">
+        <h1 id="hero-title">
+          <span class="kicker">Экспресс</span>
+          <span class="title-lockup">
+            <span class="title">GLOW UP</span>
+            <span class="title-spark" aria-hidden="true"></span>
+            <span class="title-spark" aria-hidden="true"></span>
+            <span class="title-spark" aria-hidden="true"></span>
+            <span class="title-spark" aria-hidden="true"></span>
+            <span class="title-spark" aria-hidden="true"></span>
+          </span>
+        </h1>
+        <div class="divider" aria-hidden="true"><svg class="snowflake" viewBox="0 0 24 24"><use href="#snowflake-mark"/></svg></div>
+      </header>
+      <figure class="portrait">
+        <img src="./glow-up-card-assets/rendered/hero-portrait.png" width="1121" height="1403" alt="Настя Шардакова в белой шубе">
+      </figure>
+      <section class="copy" aria-labelledby="hero-results">
+        <div class="offer-summary">
+          <h2 class="duration" id="hero-results">
+            <span class="duration-lead">За</span>
+            <span class="duration-number">
+              <span class="visually-hidden">2</span>
+              <svg viewBox="0 0 401 790" aria-hidden="true">
+                <!-- Cormorant Garamond's lining numeral, with the original text baseline. -->
+                <path fill="currentColor" transform="translate(0 703.3) scale(1 -1)" d="M1.28 0Q-2.72 0 -5.81 10.89Q-8.9 21.77 -5.45 27.22Q56.87 96 108.97 153.77Q161.07 211.55 200.43 263.21Q239.78 314.87 264.49 363Q289.2 411.13 297.48 459.6Q305.93 503.3 298.06 529.85Q290.2 556.4 270.65 568.05Q251.1 579.7 223.08 579.7Q176.8 579.7 144.6 552.69Q112.4 525.68 95.1 484.72Q93.38 480.28 87.15 482.28Q80.93 484.28 82.93 489Q106.3 557.38 157.48 596.69Q208.65 636 271.55 636Q318.45 636 346.31 615.05Q374.17 594.1 383.95 558.43Q393.72 522.75 386 478.3Q377.72 430.75 352.66 386Q327.6 341.25 292.99 300.04Q258.37 258.82 220.17 220.57Q181.97 182.32 146.7 148.14Q111.42 113.95 85.9 83.7Q83.35 81.87 83.99 81.37Q84.62 80.87 88.62 80.87Q159.92 80.87 205.62 83.46Q251.32 86.05 277.42 93.64Q303.52 101.22 315.35 115.22Q327.17 129.22 331.45 151.32Q332.45 156.32 338.45 155.19Q344.45 154.05 343.45 149.32L317.93 7.55Q316.65 0 307.93 0Q263.1 0 209.83 0Q156.55 0 102.55 0Q48.55 0 1.28 0Z"/>
+              </svg>
+            </span>
+            <span>недели</span>
+          </h2>
+          <ul class="results" role="list">
+            <li>Сочные ягодицы</li>
+            <li>Плоский животик</li>
+            <li>Минус целлюлит, отёки</li>
+            <li>Минус 3–5 кг на весах</li>
+          </ul>
+        </div>
+        <p class="wish">И правильно загаданные желания&nbsp;<span aria-hidden="true">✦</span></p>
+        <time class="hero-start" datetime="2026-12-14">Старт 14 декабря</time>
+        <a class="cta" href="https://shardakovaclub.ru/glow_up">Присоединиться</a>
+      </section>
+    </section>
+    <section class="journey" aria-labelledby="journey-title">
+      <h2 class="journey-title" id="journey-title">
+        <span class="journey-number">14 дней,</span>
+        <span class="journey-heading-copy">которые мы посвятим себе, своей фигуре, красоте и мечтам</span>
+      </h2>
+      <div class="journey-message">
+        <p>Объединимся в девчачьем комьюнити,</p>
+        <p>чтобы надеть <strong>то самое платье,</strong> влюбиться в своё отражение</p>
+        <p>и шикарными встретить 2027&nbsp;год!</p>
+      </div>
+    </section>
+    <img class="intro-velvet" src="./glow-up-velvet-transition.png" alt="">
+    <img class="still-life" src="./glow-up-card-assets/rendered/hero-still-life.png" width="1102" height="1428" alt="">
+    <img class="reference-art glass-foot" src="./glow-up-card-assets/rendered/hero-glass-foot.png" width="194" height="92" alt="">
+    <section class="program" aria-label="Программа GLOW UP">
+      <img class="program-fur" src="./glow-up-program-fur-relief.webp" width="887" height="1774" alt="">
+      <div class="program-flourish" aria-hidden="true">
+        <div class="season-divider"><svg class="snowflake" viewBox="0 0 24 24"><use href="#snowflake-mark"/></svg></div>
+        <img class="reference-art program-ribbon" src="./glow-up-card-assets/rendered/program-ribbon.png" width="426" height="280" alt="">
+      </div>
+      <ul class="program-cards" role="list">
+        <li class="program-card program-card-featured">
+          <div class="card-art card-art-cutout">
+            <svg class="card-photo card-photo-fitness" viewBox="127 124 622 1170" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Настя Шардакова в бордовом спортивном комбинезоне">
+              <image href="./glow-up-card-assets/rendered/fitness-portrait.png" width="852" height="1847"/>
+            </svg>
+          </div>
+          <div class="card-copy">
+            <h3>Подтянется фигура</h3>
+            <p>Благодаря 15&nbsp;мин. тренировкам от отеков и целлюлита</p>
+          </div>
+        </li>
+        <li class="program-card program-card-overhang">
+          <div class="card-art card-art-cutout card-art-face">
+            <svg class="card-photo" viewBox="17 -27 388 660" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Портрет Насти Шардаковой">
+              <image href="./glow-up-card-assets/rendered/face-portrait.png" y="-29" width="507" height="662"/>
+            </svg>
+          </div>
+          <div class="card-copy">
+            <h3>Уйдут отеки с лица</h3>
+            <p>Благодаря урокам BABY&nbsp;FACE для чёткого овала и свежести лица</p>
+          </div>
+        </li>
+        <li class="program-card program-card-overhang">
+          <div class="card-art card-art-product card-art-bowl">
+            <img class="card-photo" src="./glow-up-card-assets/berry-bowl-complete.webp" alt="">
+          </div>
+          <div class="card-copy">
+            <h3>Питание в удовольствие</h3>
+            <p>Все рационы вкусные, сытные и полезные</p>
+          </div>
+        </li>
+        <li class="program-card program-card-overhang program-card-detailed">
+          <div class="card-art card-art-product card-art-brushes">
+            <img class="card-photo" src="./glow-up-card-assets/makeup-brushes-complete.webp" alt="">
+          </div>
+          <div class="card-copy">
+            <h3>Научишься делать дорогой макияж</h3>
+            <p>На уроке от визажиста для твоего самого эффектного новогоднего образа</p>
+          </div>
+        </li>
+        <li class="program-card program-card-overhang program-card-detailed">
+          <div class="card-art card-art-cutout card-art-style">
+            <svg class="card-photo" viewBox="2 33 314 563" preserveAspectRatio="xMinYMin meet" aria-hidden="true">
+              <image href="./glow-up-card-assets/style.webp" width="366" height="650" clip-path="url(#style-card-contour)"/>
+            </svg>
+          </div>
+          <div class="card-copy">
+            <h3>Соберешь стильный образ</h3>
+            <p>Узнаешь, как подчеркнуть фигуру и выглядеть шикарно на праздниках</p>
+          </div>
+        </li>
+        <li class="program-card program-card-detailed program-card-goals">
+          <div class="card-art">
+            <svg class="reference-art card-photo" viewBox="372 1625 158 205" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#blocks-reference"/></svg>
+          </div>
+          <div class="card-copy">
+            <h3>Загадаем желания</h3>
+            <p>Научу правильно ставить цели и воплощать желания в жизнь</p>
+          </div>
+        </li>
+      </ul>
+      <div class="program-bonus">
+        <div class="card-art bonus-art">
+          <img class="card-photo" src="./glow-up-card-assets/ornament.webp" alt="">
+          <svg class="card-photo bonus-ornament-overhang" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <clipPath id="bonus-ornament-crown">
+                <path d="M208 65 Q209 58 234 58 A23.5 23.5 0 1 1 264 58 Q289 58 291 65 L291 96 Q291 105 316 115 L184 115 Q207 105 208 95 Z M239 57 H260 A19 19 0 1 0 239 57 Z" clip-rule="evenodd"/>
+              </clipPath>
+            </defs>
+            <image href="./glow-up-card-assets/ornament.webp" width="500" height="500" clip-path="url(#bonus-ornament-crown)"/>
+          </svg>
+        </div>
+        <div class="bonus-copy">
+          <h3>Щепотка волшебства</h3>
+          <p>Особенная новогодняя практика на 2027 год</p>
+        </div>
+      </div>
+    </section>
+    </div>
+    <section class="transformations" aria-labelledby="transformations-title">
+      <header class="transformations-intro">
+        <div class="season-divider" aria-hidden="true"><svg class="snowflake" viewBox="0 0 24 24"><use href="#snowflake-mark"/></svg></div>
+        <h2 id="transformations-title">А теперь представь <em>своё преображение…</em></h2>
+        <p>Посмотри на результаты моих девочек без изнурительных тренировок и&nbsp;жёстких диет</p>
+      </header>
+
+      <div class="comparison comparison-gallery">
+        <div class="comparison-header">
+          <h3 id="figure-comparisons-title">Подтянутая фигура</h3>
+        </div>
+        <ul class="comparison-track" id="figure-comparisons" tabindex="0" role="list" aria-labelledby="figure-comparisons-title">
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 1 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-01.jpg" width="1280" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 2 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-02.jpg" width="1280" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 3 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-03.jpg" width="1280" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 4 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-04.jpg" width="971" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 5 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-05.jpg" width="1280" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 6 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-06.jpg" width="875" height="806" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 7 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-07.jpg" width="833" height="572" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 8 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-08.jpg" width="1206" height="989" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 9 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-09.jpg" width="720" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после, результат 10 из 10">
+              <img src="./glow-up-card-assets/figure-results/figure-10.jpg" width="1280" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+        </ul>
+        <div class="comparison-toolbar">
+          <span class="comparison-count" aria-live="polite" aria-atomic="true">01 / 10</span>
+          <span class="comparison-hint">Нажми, чтобы увеличить</span>
+          <div class="comparison-controls" hidden>
+            <button type="button" aria-controls="figure-comparisons" aria-label="Предыдущий результат"></button>
+            <button type="button" aria-controls="figure-comparisons" aria-label="Следующий результат"></button>
+          </div>
+        </div>
+        <dialog class="comparison-dialog" aria-label="Результат до и после">
+          <form method="dialog">
+            <button type="submit" class="comparison-close" aria-label="Закрыть фото" autofocus>×</button>
+          </form>
+        </dialog>
+      </div>
+
+      <div class="comparison comparison-gallery">
+        <div class="comparison-header">
+          <h3 id="face-comparisons-title">Сияющее лицо с&nbsp;BABY&nbsp;FACE</h3>
+        </div>
+        <ul class="comparison-track" id="face-comparisons" tabindex="0" role="list" aria-labelledby="face-comparisons-title">
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после BABY FACE, результат 1 из 6">
+              <img src="./glow-up-card-assets/face-results/face-01.png" width="853" height="770" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после BABY FACE, результат 2 из 6">
+              <img src="./glow-up-card-assets/face-results/face-02.png" width="834" height="715" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после BABY FACE, результат 3 из 6">
+              <img src="./glow-up-card-assets/face-results/face-03.png" width="855" height="811" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после BABY FACE, результат 4 из 6">
+              <img src="./glow-up-card-assets/face-results/face-04.png" width="872" height="1000" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после BABY FACE, результат 5 из 6">
+              <img src="./glow-up-card-assets/face-results/face-05.jpeg" width="793" height="878" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+          <li class="comparison-slide">
+            <button type="button" class="comparison-expand" aria-haspopup="dialog" aria-label="Увеличить фото до и после BABY FACE, результат 6 из 6">
+              <img src="./glow-up-card-assets/face-results/face-06.png" width="818" height="780" alt="" loading="lazy" decoding="async">
+              <span class="comparison-zoom" aria-hidden="true"></span>
+            </button>
+          </li>
+        </ul>
+        <div class="comparison-toolbar">
+          <span class="comparison-count" aria-live="polite" aria-atomic="true">01 / 06</span>
+          <span class="comparison-hint">Нажми, чтобы увеличить</span>
+          <div class="comparison-controls" hidden>
+            <button type="button" aria-controls="face-comparisons" aria-label="Предыдущий результат BABY FACE"></button>
+            <button type="button" aria-controls="face-comparisons" aria-label="Следующий результат BABY FACE"></button>
+          </div>
+        </div>
+        <dialog class="comparison-dialog" aria-label="Результат BABY FACE до и после">
+          <form method="dialog">
+            <button type="submit" class="comparison-close" aria-label="Закрыть фото" autofocus>×</button>
+          </form>
+        </dialog>
+      </div>
+
+      <footer class="transformations-footer">
+        <p>Твоя история преображения может начаться уже сегодня <span aria-hidden="true">❤️</span></p>
+        <a class="cta" href="#club-offer">Хочу так же</a>
+      </footer>
+    </section>
+
+    <section class="glow-gifts" id="holiday-gifts" aria-labelledby="gifts-title">
+      <div class="gifts-divider gifts-divider--top" aria-hidden="true"><span>✦</span></div>
+      <h2 class="gifts-heading" id="gifts-title">
+        Подарки для первых
+        <span><em data-fortune-limit>200</em> участниц</span>
+      </h2>
+      <p class="gifts-intro">После покупки крути беспроигрышное колесо фортуны</p>
+
+      <div class="gifts-counter" role="group" aria-label="Участницы клуба и оставшиеся подарки">
+        <div class="gifts-totals">
+          <p><strong data-fortune-joined>124</strong><span>уже в клубе</span></p>
+          <p><strong data-fortune-remaining>76</strong><span data-fortune-remaining-label>подарков осталось</span></p>
+        </div>
+        <div class="gifts-progress">
+          <progress class="visually-hidden" aria-label="Распределено подарков" max="200" value="124"></progress>
+          <span class="gifts-progress-fill" aria-hidden="true"></span>
+          <span class="gifts-progress-text" aria-hidden="true">124 из 200</span>
+        </div>
+      </div>
+
+      <p class="gifts-invitation">
+        Стань одной из первых <span data-fortune-limit>200</span> участниц<br>
+        и получи <strong>гарантированный подарок!</strong>
+      </p>
+      <p class="gifts-sold-out" hidden>Все <span data-fortune-limit>200</span> подарков распределены.</p>
+
+      <div class="gifts-prizes">
+        <img class="gifts-wheel" src="./glow-up-card-assets/fortune-wheel.webp"
+          alt="Красно-золотое колесо фортуны" width="558" height="568" loading="lazy" decoding="async">
+        <ul class="gifts-prize-list" role="list">
+          <li>
+            <span class="gifts-certificate gifts-certificate--letu">ЛЭТУАЛЬ</span>
+            <span>Сертификаты на&nbsp;<b>500 и&nbsp;1&nbsp;000&nbsp;₽</b></span>
+          </li>
+          <li>
+            <span class="gifts-certificate gifts-certificate--apple">Золотое<br>Яблоко</span>
+            <span>Сертификаты на&nbsp;<b>500 и&nbsp;1&nbsp;000&nbsp;₽</b></span>
+          </li>
+          <li>
+            <svg class="gifts-prize-icon" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+              <path d="M5 26V5a2 2 0 0 1 2-2h26a2 2 0 0 1 2 2v21M2 26h36l-3 4H5z"/>
+              <path fill="currentColor" d="m18 10 8 5-8 5z"/>
+            </svg>
+            <span>Бесплатный доступ к&nbsp;каналу с&nbsp;рационами</span>
+          </li>
+          <li>
+            <svg class="gifts-prize-icon" viewBox="0 0 40 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 6h30a2 2 0 0 1 2 2v4a4 4 0 0 0 0 8v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4a4 4 0 0 0 0-8V8a2 2 0 0 1 2-2zM15 22l10-12"/>
+              <circle cx="15" cy="12" r="2"/><circle cx="25" cy="20" r="2"/>
+            </svg>
+            <span>Большие скидки на&nbsp;другие тренировки</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="gifts-divider" aria-hidden="true"><span>✦</span></div>
+      <a class="cta gifts-cta" href="https://shardakovaclub.ru/glow_up" data-purchase-goal="fortune_purchase_click">
+        <svg class="gifts-cta-icon" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 13h24v6H4zM6 19v10h20V19M16 29V13M16 13H9a3 3 0 0 1 0-6c3 0 5 3 7 6zm0 0h7a3 3 0 0 0 0-6c-3 0-5 3-7 6z"/>
+        </svg>
+        <span class="gifts-cta-text">Вступить в клуб <span>и крутить колесо</span></span>
+        <span class="gifts-cta-arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="glow-offer" id="club-offer" aria-labelledby="offer-title">
+      <img class="offer-art" src="./glow-up-card-assets/offer-nastya-velvet.png"
+        alt="Настя Шардакова в профиль, на фоне бордового бархата" width="1199" height="1312" loading="lazy" decoding="async">
+      <h2 class="offer-title" id="offer-title">Войди в 2027 год <span>красивой и сияющей</span></h2>
+      <p class="offer-brand">
+        <span class="offer-kicker">Экспресс</span>
+        <span class="offer-wordmark" lang="en">GLOW UP</span>
+      </p>
+      <p class="offer-price">
+        <span class="offer-amount">2&#8239;490&nbsp;₽</span>
+        <span class="offer-daily">Всего <strong>178&nbsp;₽</strong> в день для себя</span>
+      </p>
+      <a class="cta offer-cta" href="https://shardakovaclub.ru/glow_up">Вступить в клуб</a>
+      <p class="offer-outro">Начни красивую жизнь <strong>прямо сейчас <span aria-hidden="true">❤️</span></strong></p>
+    </section>
+  </main>
+  <footer class="frame site-footer">
+    <div class="footer-support">
+      <h2>Нужна помощь?</h2>
+      <p>Поможем с оплатой и доступом к тренировкам</p>
+      <a class="cta footer-support-link" href="https://shardakovaclub.ru/cms/system/contact">Написать в поддержку</a>
+    </div>
+
+    <div class="footer-legal">
+      <p class="footer-owner">Шардакова Анастасия Николаевна</p>
+      <p class="footer-registration">
+        <span>ОГРНИП: 319595800031659</span>
+        <span>ИНН: 590590034339</span>
+      </p>
+      <nav class="footer-documents" aria-label="Юридическая информация">
+        <a href="https://shardakovaclub.ru/oferta_baby_face">Договор оферты</a>
+        <a href="https://shardakovaclub.ru/opd_baby_face">Политика обработки ПД</a>
+      </nav>
+    </div>
+  </footer>
+  <aside class="sticky-purchase" aria-label="Участие в GLOW UP" inert>
+    <p class="sticky-purchase__price">
+      <strong>2&#8239;490&nbsp;₽</strong>
+      <span>За все 14 дней</span>
+    </p>
+    <a class="cta sticky-purchase__button" href="https://shardakovaclub.ru/glow_up" data-purchase-goal="sticky_purchase_click">Присоединиться</a>
+  </aside>
+</body>
+</html>
