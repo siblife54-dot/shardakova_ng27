@@ -1,4 +1,5 @@
 <head>
+<meta charset="utf-8">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -89,7 +90,7 @@
     justify-content: space-between;
     min-height: 51px;
     gap: 10px;
-    padding: 0 16px;
+    padding: 6px 16px;
     border: 0;
     color: var(--button-ink);
     background: var(--button);
@@ -100,9 +101,18 @@
 
   #glow-up-hero-concepts .price {
     white-space: nowrap;
+    text-align: right;
     font-size: 13px;
     font-weight: 700;
   }
+
+  #glow-up-hero-concepts .price s,
+  #glow-up-hero-concepts .price-discount {
+    font-size: 11px;
+  }
+
+  #glow-up-hero-concepts .price s { margin-inline-end: 4px; }
+  #glow-up-hero-concepts .price-discount { display: block; }
 
   #glow-up-hero-concepts .description {
     font-size: 14px;
@@ -343,7 +353,13 @@
         </figure>
         <div class="gloss-copy">
           <p class="description">Две недели заботы о себе с короткими тренировками и поддержкой в Telegram.</p>
-          <button type="button" class="hero-cta" disabled>Участвовать <span class="price">2 490 ₽</span></button>
+          <button type="button" class="hero-cta" disabled>
+            Участвовать
+            <span class="price">
+              <s>5&#8239;000&nbsp;₽</s> <strong>2&#8239;490&nbsp;₽</strong>
+              <span class="price-discount">−50% до 14 декабря</span>
+            </span>
+          </button>
         </div>
       </article>
     </div>
@@ -362,7 +378,13 @@
         <div class="midnight-copy">
           <h1><span class="eyebrow">Экспресс</span> <strong>GLOW UP</strong> <em>к Новому году</em></h1>
           <p class="description">Две недели заботы о себе с короткими тренировками и поддержкой в Telegram.</p>
-          <button type="button" class="hero-cta" disabled>Участвовать <span class="price">2 490 ₽</span></button>
+          <button type="button" class="hero-cta" disabled>
+            Участвовать
+            <span class="price">
+              <s>5&#8239;000&nbsp;₽</s> <strong>2&#8239;490&nbsp;₽</strong>
+              <span class="price-discount">−50% до 14 декабря</span>
+            </span>
+          </button>
         </div>
       </article>
     </div>
@@ -383,7 +405,13 @@
         </div>
         <div class="poster-copy">
           <p class="description">Две недели заботы о себе с короткими тренировками и поддержкой в Telegram.</p>
-          <button type="button" class="hero-cta" disabled>Участвовать <span class="price">2 490 ₽</span></button>
+          <button type="button" class="hero-cta" disabled>
+            Участвовать
+            <span class="price">
+              <s>5&#8239;000&nbsp;₽</s> <strong>2&#8239;490&nbsp;₽</strong>
+              <span class="price-discount">−50% до 14 декабря</span>
+            </span>
+          </button>
         </div>
       </article>
     </div>

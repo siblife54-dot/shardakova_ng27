@@ -42,18 +42,32 @@
 
 .sticky-purchase__price { margin: 0; }
 
-.sticky-purchase__price strong {
-  display: block;
-  color: #ffe2aa;
-  font: 800 clamp(22px, 6.1vw, 28px)/1.05 var(--body);
+.sticky-purchase__amounts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 7px;
+}
+
+.sticky-purchase__amounts s {
+  color: #f0d2bd;
+  font-size: 12px;
+  line-height: 1.1;
   white-space: nowrap;
 }
 
-.sticky-purchase__price span {
+.sticky-purchase__price strong {
+  color: #ffe2aa;
+  font: 800 clamp(19px, 5.5vw, 26px)/1.05 var(--body);
+  white-space: nowrap;
+}
+
+.sticky-purchase__discount {
   display: block;
   margin-top: 4px;
-  color: #f0d2bd;
+  color: #ffe2aa;
   font-size: 12px;
+  font-weight: 700;
   line-height: 1.2;
 }
 
