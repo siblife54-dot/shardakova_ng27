@@ -81,33 +81,29 @@
 
 .offer-price {
   position: absolute;
-  inset: 43.25% 13.9% auto 52.7%;
+  inset: 49.5% 13.9% auto 52.7%;
+  transform: translateY(-50%);
   margin: 0;
   color: #5c0c07;
 }
 
+.offer-previous-price {
+  display: block;
+  font: 600 clamp(10px, 2.95cqw, 14px)/1 var(--body);
+}
+
 .offer-amount {
   display: block;
-  font: italic 700 clamp(27px, 8.9cqw, 43px)/.95 "Times New Roman", serif;
+  margin: .3cqw 0;
+  font: italic 700 clamp(24px, 8cqw, 38px)/.95 "Times New Roman", serif;
   font-variant-numeric: lining-nums;
 }
 
-.offer-daily {
+.offer-discount {
   display: block;
-  margin-top: .2cqw;
-  font: 400 clamp(8px, 2.2cqw, 10.6px)/1.15 Arial, var(--body);
+  font: 800 clamp(9px, 2.7cqw, 13px)/1.1 var(--body);
   white-space: nowrap;
 }
-
-.offer-daily::before {
-  display: block;
-  width: 87%;
-  margin: 0 auto .65cqw;
-  border-top: 1px solid #6f240e80;
-  content: "";
-}
-
-.offer-daily strong { font-weight: 700; }
 
 .offer-cta.cta {
   position: absolute;
